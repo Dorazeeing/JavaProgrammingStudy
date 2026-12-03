@@ -59,7 +59,7 @@
 - [x] Chapter 30 - 스트림 2 (p753-780)
 - [x] Chapter 31 - 시각과 날짜의 처리 (p781-806)
 - [x] Chapter 32 - I/O 스트림 (p807-844)
-- [ ] Chapter 33 - NIO 그리고 NIO.2 (p845-872)
+- [x] Chapter 33 - NIO 그리고 NIO.2 (p845-872)
 - [ ] Chapter 34 - 쓰레드 그리고 동기화 (p873-908)
 
 ## ✍️ 작성자
